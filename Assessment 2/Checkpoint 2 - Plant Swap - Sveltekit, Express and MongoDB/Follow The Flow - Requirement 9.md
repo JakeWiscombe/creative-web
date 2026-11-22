@@ -1,14 +1,4 @@
-# Plant Swap Shelf
-
-The repository contains two independent projects: `S2bStarterExpress` (port 3001) and `S2bStarterSveltekit` (port 5173). Do not commit either `.env` file. Each project has a `.env.example` containing variable names only.
-
-## Run it
-
-1. In `S2bStarterExpress`, run `npm install`, copy `.env.example` to `.env`, set `MONGODB_URI` to your MongoDB Atlas connection string using the database `PlantJakeW`, then run `npm run dev`.
-2. In a second terminal, in `S2bStarterSveltekit`, run `npm install`, copy `.env.example` to `.env`, set `PLANT_API_URL` to the Express API address, then run `npm run dev`.
-3. Open http://localhost:5173/shelf. Four sample plants are in the configured `PlantJakeW` database; use Compass to confirm. If you connect a different database, add at least three plants from the form.
-
-## Follow the flow
+## Follow the Flow - Requirement 9
 
 ### 1. Where is it decided?
 
