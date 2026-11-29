@@ -142,3 +142,5 @@ I've already spoke about what experiements I've carried out as these were all co
 
     ![Showcase of two different call to action banners](image-5.png)
     ![Code snippet of the prop-based components](image-6.png)
+
+  I kind of yapped a little bit too much, apologies!
